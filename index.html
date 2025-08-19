@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- icons from flaticons -->
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.1.0/uicons-bold-rounded/css/uicons-bold-rounded.css'>
+    <link rel='stylesheet'
+        href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel='stylesheet'
+        href='https://cdn-uicons.flaticon.com/2.1.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <link rel='stylesheet'
+        href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel='stylesheet'
+        href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="weather-input glass">
+            <div class="input-group">
+                <input type="text" id="userLocation" placeholder="Search for places">
+                <select class="converter" id="converter">
+                    <option value="c">°C</option>
+                    <option value="f">°F</option>
+                </select>
+                <i class="fi fi-br-search-location" id="searchButton"></i>
+            </div>
+            <div class="weather-input-container">
+                <div class="weatherIcon"></div>
+                <h2 class="temperature"></h2>
+                <div class="feelslike"></div>
+                <div class="description"></div>
+                <div class="date"></div>
+                <div class="city"></div>
+            </div>
+        </div>
+        <div class="weather-output">
+            <!-- today's update -->
+            <h2 class="heading">Update for Today</h2>
+            <div class="Highlights">
+                <div class="glass highlight-item">
+                    <i class="fi fi-rs-humidity" style="color: rgb(42, 42, 181);"></i>
+                    <h3>Humidity</h3>
+                    <h1 class="HValue"></h1>
+                </div>
+                <div class="glass highlight-item">
+                    <i class="fi fi-sr-wind" style="color: rgb(118, 240, 240);"></i>
+                    <h3>Wind Speed</h3>
+                    <h1 class="WValue"></h1>
+                </div>
+                <div class="glass highlight-item">
+                    <i class="fi fi-rs-sunrise-alt" style="color: rgb(255, 251, 0);"></i>
+                    <h3>Sunrise</h3>
+                    <h1 id="SRValue"></h1>
+                </div>
+                <div class="glass highlight-item">
+                    <i class="fi fi-rs-sunset" style="color: rgb(185, 146, 40);"></i>
+                    <h3>Sunset</h3>
+                    <h1 id="SSValue"></h1>
+                </div>
+            </div>
+            <!-- upcoming days update -->
+            <h2 class="heading">Upcoming Days</h2>
+            <div class="forecast-container glass">
+                <div class="forecast-scroll">
+                    <div class="forecast"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
